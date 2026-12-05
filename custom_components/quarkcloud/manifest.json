@@ -2,7 +2,7 @@
   "domain": "quarkcloud",
   "name": "Quark Cloud Drive",
   "after_dependencies": ["media_source"],
-  "categories": ["productivity_information.documents_photos"],
+  "categories": ["computers_network.cloud_developer_tools"],
   "codeowners": ["@ha-china"],
   "config_flow": true,
   "connectivity": ["cloud"],
@@ -12,5 +12,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/ha-china/ha_quarkcloud/issues",
   "requirements": [],
-  "version": "1.1.5"
+  "version": "1.1.6"
 }
